@@ -1,3 +1,5 @@
-# skoleli.github.io
+# ozlemgozdeozkan.github.io
 
-Work in progress.
+Game marketing portfolio — playable ad showcases by Özlem Gözde Özkan Gürkan.
+
+🌐 https://ozlemgozdeozkan.github.io
