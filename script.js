@@ -1,44 +1,17 @@
+document.title                                        = CONFIG.pageTitle;
+document.getElementById("navbarBrand").textContent    = CONFIG.navbarBrand;
+document.getElementById("navHome").textContent        = CONFIG.navLinks.home;
+document.getElementById("navGames").textContent       = CONFIG.navLinks.games;
+document.getElementById("navAbout").textContent       = CONFIG.navLinks.about;
+document.getElementById("heroHeading").textContent    = CONFIG.heroHeading;
+document.getElementById("heroSubtitle").textContent   = CONFIG.heroSubtitle;
+document.getElementById("gamesSectionHeading").textContent = CONFIG.gamesSectionHeading;
+
 /**
  * Portfolio Games Loader
  * Dynamically loads games from the games/ folder
  */
-const games = [
-  {
-    name: "Pic Merge 1",
-    description: "A fun puzzle game where you merge matching pictures",
-    path: "games/picmerge/",
-    icon: "games/picmerge/icon.png",
-    thumbnail: "Puzzle Game",
-  },
-  {
-    name: "Pic Merge 2",
-    description: "A fun puzzle game where you merge matching pictures",
-    path: "games/picmerge2/",
-    icon: "games/picmerge2/icon.png",
-    thumbnail: "Puzzle Game",
-  },
-  {
-    name: "Pic Merge 3",
-    description: "A fun puzzle game where you merge matching pictures",
-    path: "games/picmerge3/",
-    icon: "games/picmerge3/icon.png",
-    thumbnail: "Puzzle Game",
-  },
-  {
-    name: "Pic Merge 4",
-    description: "A fun puzzle game where you merge matching pictures",
-    path: "games/picmerge4/",
-    icon: "games/picmerge4/icon.png",
-    thumbnail: "Puzzle Game",
-  },
-  {
-    name: "Pic Merge 5",
-    description: "A fun puzzle game where you merge matching pictures",
-    path: "games/picmerge5/",
-    icon: "games/picmerge5/icon.png",
-    thumbnail: "Puzzle Game",
-  },
-];
+const games = CONFIG.games;
 
 /**
  * Load games into the portfolio
