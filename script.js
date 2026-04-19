@@ -45,7 +45,11 @@ function createGameCard(game, index) {
     `;
 
   card.addEventListener("click", () => {
-    openGameModal(game);
+    if (game.playables.length === 1) {
+      openGameModal(game.playables[0]);
+    } else {
+      window.location.href = "game.html?id=" + game.id;
+    }
   });
 
   return card;
@@ -54,13 +58,13 @@ function createGameCard(game, index) {
 /**
  * Open game modal with iframe
  */
-function openGameModal(game) {
+function openGameModal(playable) {
   const modal = document.getElementById("gameModal");
   const iframe = document.getElementById("modalIframe");
   const closeBtn = modal.querySelector(".modal-close");
 
-  iframe.src = game.path + "index.html";
-  iframe.title = game.name;
+  iframe.src = playable.path + "index.html";
+  iframe.title = playable.name;
   modal.style.display = "block";
 
   // Close modal when clicking close button

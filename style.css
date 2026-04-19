@@ -159,10 +159,30 @@ section {
   color: white;
 }
 
+.back-nav-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+.back-nav-link:hover {
+  background: #000;
+  color: #fff;
+}
+
 /* Games Section - Carousel */
 .games {
   padding: 4rem 0;
   background: #faf8f9;
+}
+
+#game-detail {
+  height: auto;
+  min-height: calc(100vh - 76px);
 }
 
 .games h2 {

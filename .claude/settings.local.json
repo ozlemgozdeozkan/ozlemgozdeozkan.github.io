@@ -6,7 +6,8 @@
       "Bash(cp icons/crossNumbers.png                cross-numbers/icon.png)",
       "Bash(cp htmls/FD_EN_WomanBath.html            find-differences/index.html)",
       "Bash(cp icons/findDifferences.jpg             find-differences/icon.jpg)",
-      "Bash(node *)"
+      "Bash(node *)",
+      "Bash(grep -E \"\\\\.\\(json|txt|yml|yaml\\)$\")"
     ]
   }
 }
