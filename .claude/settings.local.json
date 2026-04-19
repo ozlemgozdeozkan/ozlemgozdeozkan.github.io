@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p cross-numbers find-differences find-hidden-objects find-master hidden-tales-california hidden-tales-frog jigsaw-puzzle search-it town-match word-master-gameplay word-master-image word-mosaic wow-guru wow-search wow)",
+      "Bash(cp htmls/CN_EN_New_Version.html          cross-numbers/index.html)",
+      "Bash(cp icons/crossNumbers.png                cross-numbers/icon.png)",
+      "Bash(cp htmls/FD_EN_WomanBath.html            find-differences/index.html)",
+      "Bash(cp icons/findDifferences.jpg             find-differences/icon.jpg)",
+      "Bash(node *)"
+    ]
+  }
+}

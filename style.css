@@ -172,15 +172,6 @@ section {
   color: #333;
 }
 
-.games-carousel-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 2rem;
-  margin-top: 2rem;
-  justify-self: center;
-}
-
 .games .container{
   height:100%;
   display:flex;
@@ -189,49 +180,16 @@ section {
   justify-content:start;
 }
 
-.carousel-arrow {
-  background: linear-gradient(to right, #ff6a00, #ee0979);
-  color: white;
-  border: none;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  font-size: 1.5rem;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  flex-shrink: 0;
-}
-
-.carousel-arrow:hover {
-  transform: scale(1.1);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-}
-
-.carousel-arrow:active {
-  transform: scale(0.95);
-}
-
-.games-carousel {
-  display: flex;
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-  padding: 1rem 0;
-  /* Hide scrollbar */
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+  margin-top: 2rem;
   width: 100%;
-  max-width: 800px;
-  justify-content: flex-start;
-  scroll-snap-type: x mandatory;
-}
-
-.games-carousel::-webkit-scrollbar {
-  display: none;
+  max-width: 900px;
 }
 
 .game-card {
-  flex: 0 0 100%;
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
@@ -325,13 +283,6 @@ section {
   background: rgba(0, 0, 0, 0.9);
 }
 
-/* Responsive carousel */
-@media (min-width: 600px) {
-  .game-card {
-    flex: 0 0 calc(33.333% - 1.35rem);
-    aspect-ratio: 1;
-  }
-}
 
 /* Game Modal */
 .game-modal {

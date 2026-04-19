@@ -26,8 +26,6 @@ function loadGames() {
     gamesCarousel.appendChild(gameCard);
   });
 
-  // Setup carousel navigation
-  setupCarouselNavigation();
 }
 
 /**
@@ -96,79 +94,6 @@ function closeGameModal() {
   iframe.src = ""; // Stop the game
 }
 
-/**
- * Setup carousel navigation with arrow buttons and auto-rotate
- */
-function setupCarouselNavigation() {
-  const carousel = document.getElementById("gamesCarousel");
-  const leftArrow = document.getElementById("carouselLeft");
-  const rightArrow = document.getElementById("carouselRight");
-
-  if (!carousel || !leftArrow || !rightArrow) return;
-
-  let isTouching = false;
-
-  function getScrollAmount() {
-    const firstCard = carousel.querySelector(".game-card");
-    if (!firstCard) return 0;
-
-    // Get computed width including gap
-    const cardWidth = firstCard.offsetWidth;
-    const gap = 32; // 2rem gap
-    return cardWidth + gap;
-  }
-
-  // Auto-rotate carousel every 3 seconds
-  let autoRotateInterval = setInterval(() => {
-    if (!isTouching) {
-      carousel.scrollBy({
-        left: getScrollAmount(),
-        behavior: "smooth",
-      });
-    }
-  }, 3000);
-
-  // Reset auto-rotate on manual interaction
-  const resetAutoRotate = () => {
-    clearInterval(autoRotateInterval);
-    autoRotateInterval = setInterval(() => {
-      if (!isTouching) {
-        carousel.scrollBy({
-          left: getScrollAmount(),
-          behavior: "smooth",
-        });
-      }
-    }, 3000);
-  };
-
-  // Pause on touch
-  document.addEventListener("pointerdown", () => {
-    isTouching = true;
-    clearInterval(autoRotateInterval);
-  });
-
-  // Resume after touch ends
-  document.addEventListener("pointerup", () => {
-    isTouching = false;
-    resetAutoRotate();
-  });
-
-  leftArrow.addEventListener("click", () => {
-    carousel.scrollBy({
-      left: -getScrollAmount(),
-      behavior: "smooth",
-    });
-    resetAutoRotate();
-  });
-
-  rightArrow.addEventListener("click", () => {
-    carousel.scrollBy({
-      left: getScrollAmount(),
-      behavior: "smooth",
-    });
-    resetAutoRotate();
-  });
-}
 
 /**
  * Update active nav link based on scroll position
