@@ -164,6 +164,20 @@ const CONFIG = {
     },
     // 13
     {
+      id: "wow-zen",
+      name: "Words of Wonders: Zen",
+      icon: "games/wow-zen/icon.png",
+      playables: [
+        { name: "Easy-Normal-Hard",      path: "games/wow-zen/difficulty-levels/", icon: "games/wow-zen/icon.png" },
+        { name: "Amazon New Level",      path: "games/wow-zen/amazon-new-level/",  icon: "games/wow-zen/icon.png" },
+        { name: "3 Word Hint",           path: "games/wow-zen/3-word-hint/",       icon: "games/wow-zen/icon.png" },
+        { name: "Daily Planet",          path: "games/wow-zen/daily-planet/",      icon: "games/wow-zen/icon.png" },
+        { name: "5 Level Owl",           path: "games/wow-zen/5-level-owl/",       icon: "games/wow-zen/icon.png" },
+        { name: "Selectable Background", path: "games/wow-zen/selectable-bg/",     icon: "games/wow-zen/icon.png" },
+      ],
+    },
+    // 14
+    {
       id: "jigsaw-puzzle",
       name: "Jigsaw Puzzles - Art Gallery",
       icon: "games/jigsaw-puzzle/icon.png",
@@ -171,7 +185,7 @@ const CONFIG = {
         { name: "Jigsaw Puzzle", path: "games/jigsaw-puzzle/", icon: "games/jigsaw-puzzle/icon.png" },
       ],
     },
-    // 14
+    // 15
     {
       id: "cross-numbers",
       name: "Crossnumbers - Puzzle Games",
@@ -180,7 +194,7 @@ const CONFIG = {
         { name: "Cross Numbers", path: "games/cross-numbers/", icon: "games/cross-numbers/icon.png" },
       ],
     },
-    // 15
+    // 16
     {
       id: "ludus",
       name: "Ludus",
