@@ -10,7 +10,7 @@ const CONFIG = {
   gamesSectionHeading: "My Games",
 
   games: [
-    // ── Search & Hidden Object Games ──────────────────────────────────────
+    // 1
     {
       id: "search-it",
       name: "Search It - Hidden Objects",
@@ -39,46 +39,21 @@ const CONFIG = {
         { name: "Christmas",          path: "games/search-it/christmas/",          icon: "games/search-it/icon.png" },
       ],
     },
+    // 2
     {
-      id: "find-hidden-objects",
-      name: "Find Hidden Objects - Spot It!",
-      icon: "games/find-hidden-objects/icon.png",
+      id: "paradise-paws",
+      name: "Paradise Paws",
+      icon: "games/paradise-paws/icon.png",
       playables: [
-        { name: "Spot It!",           path: "games/find-hidden-objects/",           icon: "games/find-hidden-objects/icon.png" },
-        { name: "Bathroom",           path: "games/find-hidden-objects/bathroom/",  icon: "games/find-hidden-objects/icon.png" },
-        { name: "Key",                path: "games/find-hidden-objects/key/",       icon: "games/find-hidden-objects/icon.png" },
-        { name: "Strawberry",         path: "games/find-hidden-objects/strawberry/",icon: "games/find-hidden-objects/icon.png" },
-        { name: "Backyard",           path: "games/find-hidden-objects/backyard/",  icon: "games/find-hidden-objects/icon.png" },
-        { name: "Christmas Cat",      path: "games/find-hidden-objects/christmas-cat/", icon: "games/find-hidden-objects/icon.png" },
+        { name: "Rebuild Sanctuaries",    path: "games/paradise-paws/rebuild-sanctuaries/",       icon: "games/paradise-paws/icon.png" },
+        { name: "Save Mama",              path: "games/paradise-paws/save-mama/",                 icon: "games/paradise-paws/icon.png" },
+        { name: "Spin for Materials",     path: "games/paradise-paws/spin-for-materials/",        icon: "games/paradise-paws/icon.png" },
+        { name: "Rising Tide",            path: "games/paradise-paws/rising-tide/",               icon: "games/paradise-paws/icon.png" },
+        { name: "Spring Puzzle",          path: "games/paradise-paws/spring-puzzle/",             icon: "games/paradise-paws/icon.png" },
+        { name: "Clear Path for Snowballs", path: "games/paradise-paws/clear-path-for-snowballs/", icon: "games/paradise-paws/icon.png" },
       ],
     },
-    {
-      id: "hidden-tales",
-      name: "Hidden Tales - Find Objects!",
-      icon: "games/hidden-tales-frog/icon.png",
-      playables: [
-        { name: "Frog",       path: "games/hidden-tales-frog/",        icon: "games/hidden-tales-frog/icon.png" },
-        { name: "California", path: "games/hidden-tales-california/",  icon: "games/hidden-tales-california/icon.png" },
-      ],
-    },
-    {
-      id: "find-differences",
-      name: "Find Differences Search & Spot",
-      icon: "games/find-differences/icon.png",
-      playables: [
-        { name: "Find Differences", path: "games/find-differences/", icon: "games/find-differences/icon.png" },
-      ],
-    },
-    {
-      id: "find-master",
-      name: "Find Master - Spot Differences",
-      icon: "games/find-master/icon.png",
-      playables: [
-        { name: "Find Master", path: "games/find-master/", icon: "games/find-master/icon.png" },
-      ],
-    },
-
-    // ── Words of Wonders Series ───────────────────────────────────────────
+    // 3
     {
       id: "wow-crossword",
       name: "Words of Wonders: Crossword",
@@ -89,44 +64,13 @@ const CONFIG = {
         { name: "Category (Easy-Medium-Hard)", path: "games/wow/category-levels/",    icon: "games/wow/icon.png" },
         { name: "One Image Carousel",          path: "games/wow/one-image-carousel/", icon: "games/wow/icon.png" },
         { name: "100 Days Glow",               path: "games/wow/glow-100d/",          icon: "games/wow/icon.png" },
-        { name: "Opponent Mode",               path: "games/wow/opponent/",            icon: "games/wow/icon.png" },
+        { name: "Opponent Mode",               path: "games/wow/opponent/",           icon: "games/wow/icon.png" },
         { name: "Uncrossed Background",        path: "games/wow/uncrossed-bg/",       icon: "games/wow/icon.png" },
         { name: "Hexa Mahjong",                path: "games/wow/hexa-mahjong/",       icon: "games/wow/icon.png" },
         { name: "Wheel & Arrow Selection",     path: "games/wow/wheel-arrow/",        icon: "games/wow/icon.png" },
       ],
     },
-    {
-      id: "wow-search",
-      name: "Words of Wonders: Search",
-      icon: "games/wow-search/icon.jpg",
-      playables: [
-        { name: "Words of Wonders: Search", path: "games/wow-search/", icon: "games/wow-search/icon.jpg" },
-      ],
-    },
-    {
-      id: "wow-guru",
-      name: "Words of Wonders: Guru",
-      icon: "games/wow-guru/icon.png",
-      playables: [
-        { name: "Words of Wonders: Guru", path: "games/wow-guru/",           icon: "games/wow-guru/icon.png" },
-        { name: "Word Twist",             path: "games/wow-guru/word-twist/", icon: "games/wow-guru/icon.png" },
-      ],
-    },
-    {
-      id: "wow-zen",
-      name: "Words of Wonders: Zen",
-      icon: "games/wow-zen/icon.png",
-      playables: [
-        { name: "Easy-Normal-Hard",      path: "games/wow-zen/difficulty-levels/", icon: "games/wow-zen/icon.png" },
-        { name: "Amazon New Level",      path: "games/wow-zen/amazon-new-level/",  icon: "games/wow-zen/icon.png" },
-        { name: "3 Word Hint",           path: "games/wow-zen/3-word-hint/",       icon: "games/wow-zen/icon.png" },
-        { name: "Daily Planet",          path: "games/wow-zen/daily-planet/",      icon: "games/wow-zen/icon.png" },
-        { name: "5 Level Owl",           path: "games/wow-zen/5-level-owl/",       icon: "games/wow-zen/icon.png" },
-        { name: "Selectable Background", path: "games/wow-zen/selectable-bg/",     icon: "games/wow-zen/icon.png" },
-      ],
-    },
-
-    // ── Word & Puzzle Games ───────────────────────────────────────────────
+    // 4
     {
       id: "word-master",
       name: "Word Master",
@@ -136,6 +80,61 @@ const CONFIG = {
         { name: "Gameplay Version", path: "games/word-master-gameplay/", icon: "games/word-master-gameplay/icon.png" },
       ],
     },
+    // 5
+    {
+      id: "find-hidden-objects",
+      name: "Find Hidden Objects - Spot It!",
+      icon: "games/find-hidden-objects/icon.png",
+      playables: [
+        { name: "Spot It!",      path: "games/find-hidden-objects/",                icon: "games/find-hidden-objects/icon.png" },
+        { name: "Bathroom",      path: "games/find-hidden-objects/bathroom/",       icon: "games/find-hidden-objects/icon.png" },
+        { name: "Key",           path: "games/find-hidden-objects/key/",            icon: "games/find-hidden-objects/icon.png" },
+        { name: "Strawberry",    path: "games/find-hidden-objects/strawberry/",     icon: "games/find-hidden-objects/icon.png" },
+        { name: "Backyard",      path: "games/find-hidden-objects/backyard/",       icon: "games/find-hidden-objects/icon.png" },
+        { name: "Christmas Cat", path: "games/find-hidden-objects/christmas-cat/",  icon: "games/find-hidden-objects/icon.png" },
+      ],
+    },
+    // 6
+    {
+      id: "wow-search",
+      name: "Words of Wonders: Search",
+      icon: "games/wow-search/icon.jpg",
+      playables: [
+        { name: "Words of Wonders: Search", path: "games/wow-search/", icon: "games/wow-search/icon.jpg" },
+      ],
+    },
+    // 7
+    {
+      id: "hidden-tales",
+      name: "Hidden Tales - Find Objects!",
+      icon: "games/hidden-tales-frog/icon.png",
+      playables: [
+        { name: "Frog",       path: "games/hidden-tales-frog/",       icon: "games/hidden-tales-frog/icon.png" },
+        { name: "California", path: "games/hidden-tales-california/", icon: "games/hidden-tales-california/icon.png" },
+      ],
+    },
+    // 8
+    {
+      id: "town-match",
+      name: "Town Match!",
+      icon: "games/town-match/icon.jpg",
+      playables: [
+        { name: "Town Match",    path: "games/town-match/",                icon: "games/town-match/icon.jpg" },
+        { name: "Thief Mix",     path: "games/town-match/thief-mix/",      icon: "games/town-match/icon.jpg" },
+        { name: "Thief New Map", path: "games/town-match/thief-new-map/",  icon: "games/town-match/icon.jpg" },
+        { name: "Wild West",     path: "games/town-match/wild-west/",      icon: "games/town-match/icon.jpg" },
+      ],
+    },
+    // 9
+    {
+      id: "find-differences",
+      name: "Find Differences Search & Spot",
+      icon: "games/find-differences/icon.png",
+      playables: [
+        { name: "Find Differences", path: "games/find-differences/", icon: "games/find-differences/icon.png" },
+      ],
+    },
+    // 10
     {
       id: "word-mosaic",
       name: "Word Mosaic",
@@ -144,6 +143,35 @@ const CONFIG = {
         { name: "Word Mosaic", path: "games/word-mosaic/", icon: "games/word-mosaic/icon.png" },
       ],
     },
+    // 11
+    {
+      id: "wow-guru",
+      name: "Words of Wonders: Guru",
+      icon: "games/wow-guru/icon.png",
+      playables: [
+        { name: "Words of Wonders: Guru", path: "games/wow-guru/",            icon: "games/wow-guru/icon.png" },
+        { name: "Word Twist",             path: "games/wow-guru/word-twist/", icon: "games/wow-guru/icon.png" },
+      ],
+    },
+    // 12
+    {
+      id: "find-master",
+      name: "Find Master - Spot Differences",
+      icon: "games/find-master/icon.png",
+      playables: [
+        { name: "Find Master", path: "games/find-master/", icon: "games/find-master/icon.png" },
+      ],
+    },
+    // 13
+    {
+      id: "jigsaw-puzzle",
+      name: "Jigsaw Puzzles - Art Gallery",
+      icon: "games/jigsaw-puzzle/icon.png",
+      playables: [
+        { name: "Jigsaw Puzzle", path: "games/jigsaw-puzzle/", icon: "games/jigsaw-puzzle/icon.png" },
+      ],
+    },
+    // 14
     {
       id: "cross-numbers",
       name: "Crossnumbers - Puzzle Games",
@@ -152,48 +180,13 @@ const CONFIG = {
         { name: "Cross Numbers", path: "games/cross-numbers/", icon: "games/cross-numbers/icon.png" },
       ],
     },
-
-    // ── Match & Strategy Games ────────────────────────────────────────────
-    {
-      id: "town-match",
-      name: "Town Match!",
-      icon: "games/town-match/icon.jpg",
-      playables: [
-        { name: "Town Match",      path: "games/town-match/",           icon: "games/town-match/icon.jpg" },
-        { name: "Thief Mix",       path: "games/town-match/thief-mix/", icon: "games/town-match/icon.jpg" },
-        { name: "Thief New Map",   path: "games/town-match/thief-new-map/", icon: "games/town-match/icon.jpg" },
-        { name: "Wild West",       path: "games/town-match/wild-west/", icon: "games/town-match/icon.jpg" },
-      ],
-    },
+    // 15
     {
       id: "ludus",
       name: "Ludus",
       icon: "games/ludus/icon.png",
       playables: [
         { name: "Archer Girl", path: "games/ludus/archer-girl/", icon: "games/ludus/icon.png" },
-      ],
-    },
-
-    // ── Casual & Other Games ──────────────────────────────────────────────
-    {
-      id: "paradise-paws",
-      name: "Paradise Paws",
-      icon: "games/paradise-paws/icon.png",
-      playables: [
-        { name: "Rebuild Sanctuaries", path: "games/paradise-paws/rebuild-sanctuaries/", icon: "games/paradise-paws/icon.png" },
-        { name: "Save Mama",           path: "games/paradise-paws/save-mama/",           icon: "games/paradise-paws/icon.png" },
-        { name: "Spin for Materials",  path: "games/paradise-paws/spin-for-materials/",  icon: "games/paradise-paws/icon.png" },
-        { name: "Rising Tide",         path: "games/paradise-paws/rising-tide/",         icon: "games/paradise-paws/icon.png" },
-        { name: "Spring Puzzle",       path: "games/paradise-paws/spring-puzzle/",            icon: "games/paradise-paws/icon.png" },
-        { name: "Clear Path for Snowballs", path: "games/paradise-paws/clear-path-for-snowballs/", icon: "games/paradise-paws/icon.png" },
-      ],
-    },
-    {
-      id: "jigsaw-puzzle",
-      name: "Jigsaw Puzzles - Art Gallery",
-      icon: "games/jigsaw-puzzle/icon.png",
-      playables: [
-        { name: "Jigsaw Puzzle", path: "games/jigsaw-puzzle/", icon: "games/jigsaw-puzzle/icon.png" },
       ],
     },
   ],
