@@ -16,9 +16,10 @@ function loadPlayables() {
   game.playables.forEach((playable) => {
     const card = document.createElement("div");
     card.className = "game-card";
+    const previewSrc = playable.path + "preview.png";
     card.innerHTML = `
       <div class="game-card-front">
-        <img src="${playable.icon}" alt="${playable.name}" class="game-icon">
+        <img src="${previewSrc}" alt="${playable.name}" class="game-icon">
         <div class="game-name-overlay">${playable.name}</div>
       </div>
     `;
