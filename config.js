@@ -29,13 +29,27 @@ const CONFIG = {
       ],
     },
     {
-      id: "words-of-wonders",
-      name: "Words of Wonders",
+      id: "wow-crossword",
+      name: "Words of Wonders: Crossword",
       icon: "games/wow/icon.png",
       playables: [
-        { name: "Crossword", path: "games/wow/", icon: "games/wow/icon.png" },
-        { name: "Search", path: "games/wow-search/", icon: "games/wow-search/icon.jpg" },
-        { name: "Guru", path: "games/wow-guru/", icon: "games/wow-guru/icon.png" },
+        { name: "Words of Wonders: Crossword", path: "games/wow/", icon: "games/wow/icon.png" },
+      ],
+    },
+    {
+      id: "wow-search",
+      name: "Words of Wonders: Search",
+      icon: "games/wow-search/icon.jpg",
+      playables: [
+        { name: "Words of Wonders: Search", path: "games/wow-search/", icon: "games/wow-search/icon.jpg" },
+      ],
+    },
+    {
+      id: "wow-guru",
+      name: "Words of Wonders: Guru",
+      icon: "games/wow-guru/icon.png",
+      playables: [
+        { name: "Words of Wonders: Guru", path: "games/wow-guru/", icon: "games/wow-guru/icon.png" },
       ],
     },
     {
