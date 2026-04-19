@@ -11,7 +11,16 @@
       "Bash(npm init *)",
       "Bash(npm install *)",
       "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(xargs file *)",
+      "Bash(convert --version)",
+      "Bash(sips --help)",
+      "Bash(cp /Users/bilalemregurkan/repos/skoleli/games/paradise-paws/icon.jpg /tmp/test_icon_orig.jpg)",
+      "Bash(sips -Z 512 /tmp/test_icon_orig.jpg --out /tmp/test_icon_512.jpg)",
+      "Read(//tmp/**)",
+      "Bash(chmod +x /Users/bilalemregurkan/repos/skoleli/scripts/upscale-icons.sh)",
+      "Bash(bash /Users/bilalemregurkan/repos/skoleli/scripts/upscale-icons.sh)",
+      "Bash(git -C /Users/bilalemregurkan/repos/skoleli ls-files temp/)"
     ]
   }
 }
