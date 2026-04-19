@@ -6,7 +6,6 @@ const CONFIG = {
   navLinks: {
     home:   "Home",
     games:  "Games",
-    about:  "About",
   },
   gamesSectionHeading: "My Games",
 
@@ -43,14 +42,14 @@ const CONFIG = {
     {
       id: "find-hidden-objects",
       name: "Find Hidden Objects - Spot It!",
-      icon: "games/find-hidden-objects/icon.jpg",
+      icon: "games/find-hidden-objects/icon.png",
       playables: [
-        { name: "Spot It!",           path: "games/find-hidden-objects/",           icon: "games/find-hidden-objects/icon.jpg" },
-        { name: "Bathroom",           path: "games/find-hidden-objects/bathroom/",  icon: "games/find-hidden-objects/icon.jpg" },
-        { name: "Key",                path: "games/find-hidden-objects/key/",       icon: "games/find-hidden-objects/icon.jpg" },
-        { name: "Strawberry",         path: "games/find-hidden-objects/strawberry/",icon: "games/find-hidden-objects/icon.jpg" },
-        { name: "Backyard",           path: "games/find-hidden-objects/backyard/",  icon: "games/find-hidden-objects/icon.jpg" },
-        { name: "Christmas Cat",      path: "games/find-hidden-objects/christmas-cat/", icon: "games/find-hidden-objects/icon.jpg" },
+        { name: "Spot It!",           path: "games/find-hidden-objects/",           icon: "games/find-hidden-objects/icon.png" },
+        { name: "Bathroom",           path: "games/find-hidden-objects/bathroom/",  icon: "games/find-hidden-objects/icon.png" },
+        { name: "Key",                path: "games/find-hidden-objects/key/",       icon: "games/find-hidden-objects/icon.png" },
+        { name: "Strawberry",         path: "games/find-hidden-objects/strawberry/",icon: "games/find-hidden-objects/icon.png" },
+        { name: "Backyard",           path: "games/find-hidden-objects/backyard/",  icon: "games/find-hidden-objects/icon.png" },
+        { name: "Christmas Cat",      path: "games/find-hidden-objects/christmas-cat/", icon: "games/find-hidden-objects/icon.png" },
       ],
     },
     {
@@ -65,17 +64,17 @@ const CONFIG = {
     {
       id: "find-differences",
       name: "Find Differences Search & Spot",
-      icon: "games/find-differences/icon.jpg",
+      icon: "games/find-differences/icon.png",
       playables: [
-        { name: "Find Differences", path: "games/find-differences/", icon: "games/find-differences/icon.jpg" },
+        { name: "Find Differences", path: "games/find-differences/", icon: "games/find-differences/icon.png" },
       ],
     },
     {
       id: "find-master",
       name: "Find Master - Spot Differences",
-      icon: "games/find-master/icon.jpg",
+      icon: "games/find-master/icon.png",
       playables: [
-        { name: "Find Master", path: "games/find-master/", icon: "games/find-master/icon.jpg" },
+        { name: "Find Master", path: "games/find-master/", icon: "games/find-master/icon.png" },
       ],
     },
 
@@ -131,10 +130,10 @@ const CONFIG = {
     {
       id: "word-master",
       name: "Word Master",
-      icon: "games/word-master-image/icon.jpg",
+      icon: "games/word-master-image/icon.png",
       playables: [
-        { name: "Image Version",    path: "games/word-master-image/",    icon: "games/word-master-image/icon.jpg" },
-        { name: "Gameplay Version", path: "games/word-master-gameplay/", icon: "games/word-master-gameplay/icon.jpg" },
+        { name: "Image Version",    path: "games/word-master-image/",    icon: "games/word-master-image/icon.png" },
+        { name: "Gameplay Version", path: "games/word-master-gameplay/", icon: "games/word-master-gameplay/icon.png" },
       ],
     },
     {
@@ -169,9 +168,9 @@ const CONFIG = {
     {
       id: "ludus",
       name: "Ludus",
-      icon: "games/ludus/icon.jpg",
+      icon: "games/ludus/icon.png",
       playables: [
-        { name: "Archer Girl", path: "games/ludus/archer-girl/", icon: "games/ludus/icon.jpg" },
+        { name: "Archer Girl", path: "games/ludus/archer-girl/", icon: "games/ludus/icon.png" },
       ],
     },
 
@@ -179,13 +178,13 @@ const CONFIG = {
     {
       id: "paradise-paws",
       name: "Paradise Paws",
-      icon: "games/paradise-paws/icon.jpg",
+      icon: "games/paradise-paws/icon.png",
       playables: [
-        { name: "Rebuild Sanctuaries", path: "games/paradise-paws/rebuild-sanctuaries/", icon: "games/paradise-paws/icon.jpg" },
-        { name: "Save Mama",           path: "games/paradise-paws/save-mama/",           icon: "games/paradise-paws/icon.jpg" },
-        { name: "Spin for Materials",  path: "games/paradise-paws/spin-for-materials/",  icon: "games/paradise-paws/icon.jpg" },
-        { name: "Rising Tide",         path: "games/paradise-paws/rising-tide/",         icon: "games/paradise-paws/icon.jpg" },
-        { name: "Spring Puzzle",       path: "games/paradise-paws/spring-puzzle/",       icon: "games/paradise-paws/icon.jpg" },
+        { name: "Rebuild Sanctuaries", path: "games/paradise-paws/rebuild-sanctuaries/", icon: "games/paradise-paws/icon.png" },
+        { name: "Save Mama",           path: "games/paradise-paws/save-mama/",           icon: "games/paradise-paws/icon.png" },
+        { name: "Spin for Materials",  path: "games/paradise-paws/spin-for-materials/",  icon: "games/paradise-paws/icon.png" },
+        { name: "Rising Tide",         path: "games/paradise-paws/rising-tide/",         icon: "games/paradise-paws/icon.png" },
+        { name: "Spring Puzzle",       path: "games/paradise-paws/spring-puzzle/",       icon: "games/paradise-paws/icon.png" },
       ],
     },
     {

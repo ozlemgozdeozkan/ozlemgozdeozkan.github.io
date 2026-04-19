@@ -2,7 +2,6 @@ document.title                                        = CONFIG.pageTitle;
 document.getElementById("navbarBrand").textContent    = CONFIG.navbarBrand;
 document.getElementById("navHome").textContent        = CONFIG.navLinks.home;
 document.getElementById("navGames").textContent       = CONFIG.navLinks.games;
-document.getElementById("navAbout").textContent       = CONFIG.navLinks.about;
 document.getElementById("heroHeading").textContent    = CONFIG.heroHeading;
 document.getElementById("heroSubtitle").textContent   = CONFIG.heroSubtitle;
 document.getElementById("gamesSectionHeading").textContent = CONFIG.gamesSectionHeading;
