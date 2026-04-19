@@ -184,7 +184,8 @@ const CONFIG = {
         { name: "Save Mama",           path: "games/paradise-paws/save-mama/",           icon: "games/paradise-paws/icon.png" },
         { name: "Spin for Materials",  path: "games/paradise-paws/spin-for-materials/",  icon: "games/paradise-paws/icon.png" },
         { name: "Rising Tide",         path: "games/paradise-paws/rising-tide/",         icon: "games/paradise-paws/icon.png" },
-        { name: "Spring Puzzle",       path: "games/paradise-paws/spring-puzzle/",       icon: "games/paradise-paws/icon.png" },
+        { name: "Spring Puzzle",       path: "games/paradise-paws/spring-puzzle/",            icon: "games/paradise-paws/icon.png" },
+        { name: "Clear Path for Snowballs", path: "games/paradise-paws/clear-path-for-snowballs/", icon: "games/paradise-paws/icon.png" },
       ],
     },
     {

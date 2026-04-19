@@ -20,7 +20,11 @@
       "Read(//tmp/**)",
       "Bash(chmod +x /Users/bilalemregurkan/repos/skoleli/scripts/upscale-icons.sh)",
       "Bash(bash /Users/bilalemregurkan/repos/skoleli/scripts/upscale-icons.sh)",
-      "Bash(git -C /Users/bilalemregurkan/repos/skoleli ls-files temp/)"
+      "Bash(git -C /Users/bilalemregurkan/repos/skoleli ls-files temp/)",
+      "Bash(git *)",
+      "Bash(gh auth *)",
+      "Bash(cp /Users/bilalemregurkan/repos/skoleli/games/word-master-image/icon.png /tmp/wm_swap.png)",
+      "Bash(cp /tmp/wm_swap.png /Users/bilalemregurkan/repos/skoleli/games/word-mosaic/icon.png)"
     ]
   }
 }
